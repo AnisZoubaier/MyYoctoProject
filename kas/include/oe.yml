@@ -1,0 +1,19 @@
+header:
+  version: 14
+
+repos:
+  bitbake:
+    url: https://git.openembedded.org/bitbake
+    path: layers/bitbake
+    branch: "2.8"
+    commit : 10118785e4a670bce4980e1044c0888a8b6e84af
+    layers:
+      bitbake: disabled
+
+  openembedded-core:
+    url: https://git.openembedded.org/openembedded-core
+    path: layers/openembedded-core
+    branch: scarthgap
+    commit : a1f4ae4e569bc0e36c27c1e4651e502e54d63b28
+    layers:
+      meta:

@@ -1,0 +1,12 @@
+header:
+  version: 14
+
+repos:
+  meta-anis:
+    path: meta-anis
+
+  meta-distro:
+    path: meta-distro
+
+  meta-bsp:
+    path: meta-bsp
